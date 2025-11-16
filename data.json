@@ -1,0 +1,4322 @@
+[
+  {
+    "id":1,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":4813.88,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":2,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2358.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":3,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2186.79,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":4,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3205.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":5,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2422.33,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":6,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1687.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":7,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1135.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":8,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1023.91,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":9,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2044.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":10,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1153.23,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":11,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1101.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":12,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1645.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":13,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1449.21,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":14,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":859.186,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":15,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2144.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":16,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":2656.88,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":17,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1522.08,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":18,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":379.518,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":19,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":958.077,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":20,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":301.014,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":21,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2412.09,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":22,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":293.206,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":23,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2356.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":24,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":1755.61,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":25,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":545.505,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":26,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":639.987,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":27,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":176.506,
+    "satuan":"RIBU ORANG",
+    "tahun":2010
+  },
+  {
+    "id":28,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":4943.75,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":29,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2376.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":30,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2201.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":31,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3272.83,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":32,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2450.43,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":33,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1699.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":34,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1142.23,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":35,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1030.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":36,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2060.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":37,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1158.88,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":38,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1110.08,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":39,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1654.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":40,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1464.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":41,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":872.599,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":42,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2172.29,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":43,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":2769.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":44,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1545.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":45,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":381.729,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":46,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":976.791,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":47,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":304.704,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":48,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2429.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":49,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":295.981,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":50,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2427.07,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":51,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":1823.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":52,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":554.175,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":53,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":644.305,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":54,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":177.587,
+    "satuan":"RIBU ORANG",
+    "tahun":2011
+  },
+  {
+    "id":55,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5073.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":56,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2393.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":57,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2213.89,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":58,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3339.68,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":59,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2477.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":60,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1710.43,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":61,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1148.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":62,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1036.49,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":63,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2076.61,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":64,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1164.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":65,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1117.92,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":66,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1663.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":67,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1480.71,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":68,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":885.386,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":69,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2199.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":70,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":2884.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":71,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1567.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":72,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":383.915,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":73,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":995.081,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":74,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":308.405,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":75,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2444.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":76,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":298.825,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":77,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2498.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":78,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":1891.98,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":79,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":562.721,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":80,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":648.178,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":81,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":178.728,
+    "satuan":"RIBU ORANG",
+    "tahun":2012
+  },
+  {
+    "id":82,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5202.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":83,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2408.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":84,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2225.31,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":85,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3405.48,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":86,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2502.41,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":87,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1720.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":88,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1155.47,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":89,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1042.79,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":90,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2093.07,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":91,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1170.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":92,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1125.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":93,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1672.68,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":94,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1496.89,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":95,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":898.001,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":96,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2225.38,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":97,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3002.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":98,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1588.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":99,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":386.129,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":100,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1013.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":101,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":311.822,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":102,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2458.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":103,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":301.728,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":104,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2570.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":105,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":1962.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":106,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":570.991,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":107,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":651.676,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":108,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":179.706,
+    "satuan":"RIBU ORANG",
+    "tahun":2013
+  },
+  {
+    "id":109,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5331.15,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":110,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2422.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":111,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2235.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":112,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3470.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":113,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2526.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":114,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1728.59,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":115,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1162.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":116,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1049.08,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":117,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2109.59,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":118,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1176.31,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":119,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1131.52,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":120,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1682.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":121,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1513.09,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":122,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":910.007,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":123,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2250.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":124,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3122.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":125,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1609.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":126,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":388.32,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":127,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1030.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":128,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":315.001,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":129,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2470.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":130,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":304.584,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":131,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2642.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":132,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2033.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":133,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":579.015,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":134,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":654.794,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":135,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":180.515,
+    "satuan":"RIBU ORANG",
+    "tahun":2014
+  },
+  {
+    "id":136,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5459.67,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":137,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2434.22,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":138,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2243.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":139,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3534.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":140,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2548.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":141,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1736.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":142,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1168.68,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":143,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1055.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":144,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2126.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":145,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1182.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":146,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1137.27,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":147,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1691.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":148,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1529.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":149,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":921.598,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":150,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2273.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":151,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3246.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":152,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1629.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":153,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":390.483,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":154,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1047.92,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":155,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":318.117,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":156,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2481.47,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":157,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":307.494,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":158,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2714.82,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":159,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2106.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":160,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":586.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":161,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":657.477,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":162,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":181.425,
+    "satuan":"RIBU ORANG",
+    "tahun":2015
+  },
+  {
+    "id":163,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5587.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":164,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2444.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":165,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2250.98,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":166,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3596.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":167,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2569.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":168,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1742.28,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":169,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1175.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":170,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1061.89,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":171,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2143.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":172,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1188.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":173,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1142.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":174,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1700.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":175,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1546.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":176,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":932.701,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":177,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2295.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":178,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3371.69,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":179,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1648.39,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":180,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":392.817,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":181,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1064.69,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":182,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":321.097,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":183,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2490.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":184,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":310.486,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":185,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2787.21,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":186,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2179.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":187,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":594.021,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":188,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":659.606,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":189,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":181.901,
+    "satuan":"RIBU ORANG",
+    "tahun":2016
+  },
+  {
+    "id":190,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5715.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":191,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2453.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":192,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2256.59,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":193,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3657.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":194,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2588.84,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":195,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1747.32,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":196,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1181.98,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":197,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1068.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":198,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2159.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":199,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1193.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":200,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1146.44,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":201,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1709.99,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":202,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1562.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":203,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":943.337,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":204,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2316.49,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":205,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3500.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":206,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1666.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":207,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":395.098,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":208,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1081.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":209,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":323.788,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":210,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2497.94,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":211,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":313.325,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":212,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2859.63,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":213,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2254.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":214,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":601.099,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":215,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":661.404,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":216,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":182.388,
+    "satuan":"RIBU ORANG",
+    "tahun":2017
+  },
+  {
+    "id":217,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5840.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":218,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2460.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":219,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2260.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":220,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3717.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":221,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2606.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":222,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1751.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":223,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1188.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":224,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1074.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":225,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2176.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":226,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1199.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":227,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1149.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":228,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1719.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":229,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1579.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":230,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":953.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":231,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2336.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":232,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3630.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":233,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1683.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":234,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":397.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":235,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1096.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":236,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":326.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":237,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2503.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":238,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":316.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":239,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2931.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":240,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2330.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":241,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":607.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":242,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":662.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":243,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":182.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2018
+  },
+  {
+    "id":244,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5965.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":245,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2466.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":246,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2263.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":247,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3775.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":248,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2622.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":249,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1754.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":250,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1195.2,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":251,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1080.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":252,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2192.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":253,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1205.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":254,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1152.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":255,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1728.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":256,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1595.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":257,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":962.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":258,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2353.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":259,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3763.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":260,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1699.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":261,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":399.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":262,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1112.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":263,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":328.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":264,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2507.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":265,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":319.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":266,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":3003.9,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":267,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2406.8,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":268,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":614.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":269,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":663.5,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":270,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":183.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2019
+  },
+  {
+    "id":271,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5409.37,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":272,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2718.74,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":273,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2470.56,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":274,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3616.54,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":275,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2577.35,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":276,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1861.06,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":277,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1226.05,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":278,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1162.59,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":279,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2270.35,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":280,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1301.57,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":281,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1149.47,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":282,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1829.23,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":283,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1605.25,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":284,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":994.33,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":285,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2434.09,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":286,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3101.73,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":287,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1782.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":288,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":422.41,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":289,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1040.57,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":290,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":344.83,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":291,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2438.35,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":292,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":332.58,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":293,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2536.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":294,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2046.83,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":295,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":566.17,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":296,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":713.67,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":297,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":200.27,
+    "satuan":"RIBU ORANG",
+    "tahun":2020
+  },
+  {
+    "id":298,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5484.15,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":299,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2747.45,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":300,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2500.64,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":301,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3652.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":302,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2613.53,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":303,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1876.89,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":304,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1234.83,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":305,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1175.95,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":306,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2301.33,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":307,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1315.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":308,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1159.26,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":309,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1851.73,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":310,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1620.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":311,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":1008.93,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":312,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2465.57,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":313,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3148.74,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":314,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1808.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":315,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":425.59,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":316,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1050.92,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":317,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":350.15,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":318,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2461.41,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":319,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":335.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":320,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2568.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":321,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2081.13,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":322,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":574.45,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":323,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":723.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":324,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":202.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2021
+  },
+  {
+    "id":325,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5556.31,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":326,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2775.31,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":327,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2529.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":328,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3687.25,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":329,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2648.95,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":330,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1892.22,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":331,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1243.32,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":332,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1189.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":333,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2331.36,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":334,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1328.01,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":335,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1168.84,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":336,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1873.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":337,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1635.56,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":338,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":1023.18,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":339,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2496.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":340,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3193.84,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":341,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1834.23,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":342,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":428.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":343,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1060.94,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":344,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":355.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":345,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2484.15,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":346,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":338.94,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":347,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2598.07,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":348,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2113.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":349,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":582.65,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":350,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":732.48,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":351,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":205.14,
+    "satuan":"RIBU ORANG",
+    "tahun":2022
+  },
+  {
+    "id":352,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5627.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":353,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2802.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":354,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2558.14,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":355,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3721.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":356,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2683.67,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":357,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1907.05,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":358,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1251.54,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":359,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1201.76,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":360,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2360.44,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":361,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1340.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":362,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1178.24,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":363,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1894.33,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":364,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1649.82,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":365,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":1037.07,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":366,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2526.0,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":367,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3237.42,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":368,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1859.64,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":369,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":431.46,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":370,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1070.72,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":371,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":360.64,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":372,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2506.6,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":373,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":341.98,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":374,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2627.21,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":375,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2145.4,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":376,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":590.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":377,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":741.76,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":378,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":207.51,
+    "satuan":"RIBU ORANG",
+    "tahun":2023
+  },
+  {
+    "id":379,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5682.3,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":380,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2828.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":381,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2584.99,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":382,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3753.12,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":383,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2716.95,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":384,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1920.92,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":385,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1259.23,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":386,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1213.93,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":387,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2387.96,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":388,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1352.54,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":389,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1187.13,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":390,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1914.04,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":391,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1663.16,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":392,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":1050.34,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":393,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2554.38,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":394,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3273.87,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":395,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1884.19,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":396,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":434.1,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":397,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1078.35,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":398,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":365.74,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":399,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2528.16,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":400,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":344.85,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":401,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2644.06,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":402,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2163.64,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":403,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":598.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":404,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":750.73,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":405,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":209.79,
+    "satuan":"RIBU ORANG",
+    "tahun":2024
+  },
+  {
+    "id":406,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3201,
+    "nama_kabupaten_kota":"KABUPATEN BOGOR",
+    "jumlah_penduduk":5721.62,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":407,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3202,
+    "nama_kabupaten_kota":"KABUPATEN SUKABUMI",
+    "jumlah_penduduk":2852.11,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":408,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3203,
+    "nama_kabupaten_kota":"KABUPATEN CIANJUR",
+    "jumlah_penduduk":2610.32,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":409,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3204,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG",
+    "jumlah_penduduk":3783.21,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":410,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3205,
+    "nama_kabupaten_kota":"KABUPATEN GARUT",
+    "jumlah_penduduk":2748.7,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":411,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3206,
+    "nama_kabupaten_kota":"KABUPATEN TASIKMALAYA",
+    "jumlah_penduduk":1933.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":412,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3207,
+    "nama_kabupaten_kota":"KABUPATEN CIAMIS",
+    "jumlah_penduduk":1266.33,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":413,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3208,
+    "nama_kabupaten_kota":"KABUPATEN KUNINGAN",
+    "jumlah_penduduk":1225.49,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":414,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3209,
+    "nama_kabupaten_kota":"KABUPATEN CIREBON",
+    "jumlah_penduduk":2413.81,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":415,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3210,
+    "nama_kabupaten_kota":"KABUPATEN MAJALENGKA",
+    "jumlah_penduduk":1363.76,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":416,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3211,
+    "nama_kabupaten_kota":"KABUPATEN SUMEDANG",
+    "jumlah_penduduk":1195.53,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":417,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3212,
+    "nama_kabupaten_kota":"KABUPATEN INDRAMAYU",
+    "jumlah_penduduk":1932.52,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":418,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3213,
+    "nama_kabupaten_kota":"KABUPATEN SUBANG",
+    "jumlah_penduduk":1675.52,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":419,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3214,
+    "nama_kabupaten_kota":"KABUPATEN PURWAKARTA",
+    "jumlah_penduduk":1062.97,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":420,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3215,
+    "nama_kabupaten_kota":"KABUPATEN KARAWANG",
+    "jumlah_penduduk":2581.25,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":421,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3216,
+    "nama_kabupaten_kota":"KABUPATEN BEKASI",
+    "jumlah_penduduk":3303.02,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":422,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3217,
+    "nama_kabupaten_kota":"KABUPATEN BANDUNG BARAT",
+    "jumlah_penduduk":1907.82,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":423,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3218,
+    "nama_kabupaten_kota":"KABUPATEN PANGANDARAN",
+    "jumlah_penduduk":436.49,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":424,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3271,
+    "nama_kabupaten_kota":"KOTA BOGOR",
+    "jumlah_penduduk":1083.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":425,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3272,
+    "nama_kabupaten_kota":"KOTA SUKABUMI",
+    "jumlah_penduduk":370.68,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":426,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3273,
+    "nama_kabupaten_kota":"KOTA BANDUNG",
+    "jumlah_penduduk":2548.78,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":427,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3274,
+    "nama_kabupaten_kota":"KOTA CIREBON",
+    "jumlah_penduduk":347.54,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":428,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3275,
+    "nama_kabupaten_kota":"KOTA BEKASI",
+    "jumlah_penduduk":2648.27,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":429,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3276,
+    "nama_kabupaten_kota":"KOTA DEPOK",
+    "jumlah_penduduk":2167.96,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":430,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3277,
+    "nama_kabupaten_kota":"KOTA CIMAHI",
+    "jumlah_penduduk":606.38,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":431,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3278,
+    "nama_kabupaten_kota":"KOTA TASIKMALAYA",
+    "jumlah_penduduk":759.37,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  },
+  {
+    "id":432,
+    "kode_provinsi":32,
+    "nama_provinsi":"JAWA BARAT",
+    "kode_kabupaten_kota":3279,
+    "nama_kabupaten_kota":"KOTA BANJAR",
+    "jumlah_penduduk":211.96,
+    "satuan":"RIBU ORANG",
+    "tahun":2025
+  }
+]

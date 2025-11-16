@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Visualisasi Penduduk Jawa Barat</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>Visualisasi Data Penduduk Jawa Barat</h1>
+
+    <!-- Dropdown Tahun -->
+    <div class="control-panel">
+        <label for="tahunSelect">Pilih Tahun:</label>
+        <select id="tahunSelect"></select>
+    </div>
+
+    <!-- Grafik 1 -->
+    <div class="chart-container">
+        <h2>Jumlah Penduduk per Kabupaten/Kota</h2>
+        <canvas id="barChart"></canvas>
+    </div>
+
+    <!-- Grafik 2 -->
+    <div class="chart-container">
+        <h2>Tren Jumlah Penduduk per Kabupaten/Kota</h2>
+
+        <label>Pilih Kabupaten/Kota:</label>
+        <select id="kotaSelect"></select>
+
+        <canvas id="lineChart"></canvas>
+    </div>
+
+    <!-- Grafik 3 -->
+    <div class="chart-container">
+        <h2>Proporsi Jumlah Penduduk (Pie Chart)</h2>
+        <canvas id="pieChart"></canvas>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
